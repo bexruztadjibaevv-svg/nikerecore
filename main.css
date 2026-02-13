@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #FFFFFF;
+    color: #000000;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+header {
+    width: 100%;
+}
+
+.header-top {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-top img[alt="logo"] {
+    height: 20px;
+}
+
+.search-container {
+    position: relative;
+    width: 344px;
+}
+
+.search-container input {
+    width: 100%;
+    height: 44px;
+    background: #F5F5F5;
+    border: none;
+    border-radius: 100px;
+    padding: 0 48px;
+    font-size: 16px;
+    outline: none;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.orange-bar {
+    background-color: #FF7A00;
+    height: 30px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.orange-bar .container {
+    display: flex;
+    justify-content: space-between;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.title-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0 20px;
+}
+
+.title-section h1 {
+    font-size: 24px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+}
+
+.sort-dropdown {
+    font-size: 14px;
+    color: #000000;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.products-Container {
+    display: grid;
+    grid-template-columns: repeat(4, 310px);
+    gap: 40px 24px;
+    padding-bottom: 80px;
+}
+
+.card {
+    width: 310px;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card-image-hold {
+    width: 100%;
+    height: 310px;
+    background-color: #F6F6F6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.card-image-hold img {
+    max-width: 90%;
+    object-fit: contain;
+}
+
+.card-row-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card-title {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    max-width: 220px;
+}
+
+.card-price {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.card-brand {
+    font-size: 14px;
+    color: #757575;
+    margin-top: 4px;
+}
+
+.card-colors {
+    font-size: 14px;
+    color: #757575;
+    margin-top: 2px;
+}
